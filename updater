@@ -1,5 +1,5 @@
 {
-  "Version": "2.0.1",
+  "Version": "2.0.2",
  "Servers": [
     {
 "Name": "Google",
@@ -64,17 +64,6 @@
   },
   "inbounds": [
     {
-      "tag": "tun-in",
-      "protocol": "tun",
-      "settings": {
-        "name": "swock-tun",
-        "MTU": 1400,
-        "userLevel": 0,
-        "autoRoute": false,
-        "strictRoute": false
-      }
-    },
-    {
       "listen": "127.0.0.1",
       "port": 10808,
       "protocol": "socks",
@@ -116,10 +105,6 @@
         "xudpConcurrency": 16,
         "xudpProxyUDP443": "allow"
       }
-    },
-    {
-      "tag": "direct",
-      "protocol": "freedom"
     }
   ],
   "routing": {
@@ -127,11 +112,6 @@
       {
         "type": "field",
         "network": "udp",
-        "outboundTag": "ss-ws-tls"
-      },
-      {
-        "type": "field",
-        "inboundTag": ["tun-in"],
         "outboundTag": "ss-ws-tls"
       }
     ]
@@ -142,7 +122,7 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.1 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.2 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true
 }
