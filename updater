@@ -1,5 +1,5 @@
 {
-  "Version": "2.0.2",
+  "Version": "2.0.3",
  "Servers": [
     {
 "Name": "Google",
@@ -42,7 +42,7 @@
     {
 "Name": "Google Pass",
       "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
-      "SNI": "m.google.com",
+      "SNI": "",
       "SshMode": "HTTP Direct",
       "Mode": "SSH",
       "SshPort": "443"
@@ -122,7 +122,7 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.2 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.3 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true
 }
