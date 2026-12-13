@@ -1,5 +1,5 @@
 {
-  "Version": "0.0.1",
+  "Version": "2.0.0",
  "Servers": [
     {
 "Name": "Google",
@@ -41,11 +41,13 @@
   "Tweaks": [
     {
 "Name": "Google Pass",
-      "Payload": "GET wss://[host]/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
+      "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "m.google.com",
       "SshMode": "HTTP Direct",
       "Mode": "SSH",
       "SslPort": "443",
+      "Username": "deon"
+      "Password": "0000"
       "ProxyIP": "moey.gov.jm",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
@@ -61,7 +63,7 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 0.0.1 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.0 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true
 }
