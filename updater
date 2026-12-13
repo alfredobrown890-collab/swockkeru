@@ -1,5 +1,5 @@
 {
-  "Version": "2.0.3",
+  "Version": "2.0.4",
  "Servers": [
     {
 "Name": "Google",
@@ -51,6 +51,21 @@
       "Password": "0000",
       "ProxyIP": "moey.gov.jm",
       "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+   {
+"Name": "Digicel Pass",
+      "Payload": "",
+      "SNI": "mda.digicelgroup.com",
+      "SshHost": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
@@ -122,7 +137,7 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.3 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.4 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true
 }
