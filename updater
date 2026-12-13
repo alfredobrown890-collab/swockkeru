@@ -45,9 +45,10 @@
       "SNI": "m.google.com",
       "SshMode": "HTTP Direct",
       "Mode": "SSH",
-      "SslPort": "443",
-      "Username": "deon"
-      "Password": "0000"
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
       "ProxyIP": "moey.gov.jm",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
