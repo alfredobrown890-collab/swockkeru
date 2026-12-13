@@ -43,7 +43,7 @@
 "Name": "Google Pass",
       "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-      "SshMode": "HTTP Direct",
+      "SshHost": "ritronl.tech"
       "Mode": "SSH",
       "SshPort": "443"
       "SslPort": "",
