@@ -1,5 +1,42 @@
 {
-  "Version": "1.0.21",
+  "Version": "0.0.1",
+ "Servers": [
+    {
+"Name": "Google",
+      "DNS": "8.8.8.8",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+  {
+"Name": "Cloudflare",
+      "DNS": "1.1.1.1",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+  {
+"Name": "Quad 9",
+      "DNS": "9.9.9.9",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+  {
+"Name": "Rapid",
+      "DNS": "10.10.10",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Jamaica 1",
+      "DNS": "207.254.137.247",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Jamaica 2",
+      "DNS": "63.143.98.133",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
   "Tweaks": [
     {
 "Name": "Google Pass",
