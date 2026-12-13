@@ -1,5 +1,5 @@
 {
-  "Version": "2.0.0",
+  "Version": "2.0.1",
  "Servers": [
     {
 "Name": "Google",
@@ -57,13 +57,91 @@
       "Name": "Flow WorldWide PPass",
       "Subname": "Xray JSON (VMess/VLESS/Trojan)",
       "Mode": "Xray",
-      "Json": "{\n  \"log\": {\n    \"loglevel\": \"warning\"\n  },\n  \"inbounds\": [\n    {\n      \"listen\": \"127.0.0.1\",\n      \"port\": 10808,\n      \"protocol\": \"socks\",\n      \"settings\": {\n        \"auth\": \"noauth\",\n        \"udp\": true\n      }\n    }\n  ],\n  \"outbounds\": [\n    {\n      \"tag\": \"ss-ws-tls\",\n      \"protocol\": \"shadowsocks\",\n      \"settings\": {\n        \"servers\": [\n          {\n            \"address\": \"discoverflow.co\",\n            \"port\": 443,\n            \"method\": \"chacha20-poly1305\",\n            \"password\": \"nuJWMiexoN3g2IgAwj8oOzaQ\"\n          }\n        ]\n      },\n      \"streamSettings\": {\n        \"network\": \"ws\",\n        \"security\": \"tls\",\n        \"tlsSettings\": {\n          \"serverName\": \"cdn.disws.shop\"\n        },\n        \"wsSettings\": {\n          \"path\": \"/ss-ws\",\n          \"headers\": {\n            \"Host\": \"cdn.disws.shop\"\n          }\n        }\n      },\n      \"mux\": {\n        \"enabled\": true,\n        \"xudpConcurrency\": 16,\n        \"xudpProxyUDP443\": \"allow\"\n      }\n    }\n  ],\n  \"routing\": {\n    \"rules\": [\n      {\n        \"type\": \"field\",\n        \"network\": \"udp\",\n        \"outboundTag\": \"ss-ws-tls\"\n      }\n    ]\n  }\n}",
+      "Json": "{
+  "log": {
+    "loglevel": "warning"
+  },
+  "inbounds": [
+    {
+      "tag": "tun-in",
+      "protocol": "tun",
+      "settings": {
+        "name": "swock-tun",
+        "MTU": 1400,
+        "userLevel": 0,
+        "autoRoute": false,
+        "strictRoute": false
+      }
+    },
+    {
+      "listen": "127.0.0.1",
+      "port": 10808,
+      "protocol": "socks",
+      "settings": {
+        "auth": "noauth",
+        "udp": true
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "tag": "ss-ws-tls",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "discoverflow.co",
+            "port": 443,
+            "method": "chacha20-poly1305",
+            "password": "L5SsZ8TygfiXErQW4hENfS2Z"
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "cdn.disws.shop"
+        },
+        "wsSettings": {
+          "path": "/ss-ws",
+          "headers": {
+            "Host": "cdn.disws.shop"
+          }
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "xudpConcurrency": 16,
+        "xudpProxyUDP443": "allow"
+      }
+    },
+    {
+      "tag": "direct",
+      "protocol": "freedom"
+    }
+  ],
+  "routing": {
+    "rules": [
+      {
+        "type": "field",
+        "network": "udp",
+        "outboundTag": "ss-ws-tls"
+      },
+      {
+        "type": "field",
+        "inboundTag": ["tun-in"],
+        "outboundTag": "ss-ws-tls"
+      }
+    ]
+  }
+}",
       "pInfo": "Powered By DevSupport",
       "Flag": "jm"
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.0 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.1 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true
 }
