@@ -46,8 +46,8 @@
       "SshMode": "HTTP Direct",
       "Mode": "SSH",
       "SslPort": "443",
-      "ProxyIP": "",
-      "ProxyPort": "",
+      "ProxyIP": "moey.gov.jm",
+      "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
