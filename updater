@@ -41,7 +41,7 @@
   "Tweaks": [
     {
 "Name": "Google Pass",
-      "Payload": "",
+      "Payload": "GET wss://[host]/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "m.google.com",
       "SshMode": "HTTP Direct",
       "Mode": "SSH",
