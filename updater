@@ -43,7 +43,7 @@
 "Name": "Google Pass",
       "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-      "SshHost": "ritronl.tech"
+      "SshHostname": "ritronl.tech"
       "Mode": "SSH",
       "SshPort": "443"
       "SslPort": "",
@@ -58,7 +58,7 @@
 "Name": "Digicel Pass",
       "Payload": "",
       "SNI": "mda.digicelgroup.com",
-      "SshHost": "ritronl.tech"
+      "SshHostname": "ritronl.tech"
       "Mode": "SSH",
       "SshPort": ""
       "SslPort": "443",
