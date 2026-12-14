@@ -1,5 +1,5 @@
 {
-  "Version": "2.0.7",
+  "Version": "2.0.8",
  "Servers": [
     {
 "Name": "Google",
@@ -492,6 +492,36 @@
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
+ {
+"Name": "Digicel T&T1 Pass",
+      "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: cdn.tstt.co.tt[crlf]Upgrade: websocket[crlf]Expect: 100-continue[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "atm.moniepoint.com",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Digicel T&T2 Pass",
+      "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: cdn.tstt.co.tt[crlf]Upgrade: websocket[crlf]Expect: 100-continue[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "partner.zoom.us",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
 {
 "Name": "Tigo Pass",
       "Payload": "",
@@ -521,10 +551,130 @@
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
+    },
+ {
+"Name": "Claro AU Pass",
+      "Payload": "GET / HTTP/1.1[crlf]Host: ritronl.tech[crlf]Upgrade: websocket[crlf]Expect: 100-continue[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "asistencia.claro.com.ar",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "MTN ZA1 Pass",
+      "Payload": "GET / HTTP/1.1[crlf]Host: ritronl.tech[crlf]Upgrade: websocket[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "boksquad.co.za",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+{
+"Name": "MTN ZA2 Pass",
+      "Payload": "",
+      "SNI": "www.mtnonlineschool.co.za",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Telenor PK Pass",
+      "Payload": "GET / HTTP/1.1[crlf]Host: ritronl.tech[crlf]Upgrade: websocket[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "www.telenor.com.pk",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Jio IN Pass",
+      "Payload": "GET / HTTP/1.1[crlf]Host: ritronl.tech[crlf]Upgrade: websocket[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "api.jio.com.1992.in",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Lebara NG1 Pass",
+      "Payload": "GET / HTTP/1.1[crlf]Host: ritronl.tech[crlf]Upgrade: websocket[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "104.26.8.41",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Glo NG2 Pass",
+      "Payload": "GET / HTTP/1.1[crlf]Host: ritronl.tech[crlf]Upgrade: websocket[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "172.67.164.194",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Mci Ir Pass",
+      "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: wfl.localizame.claro.com.gt[crlf]Upgrade: websocket[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "wfl.localizame.claro.com.gt",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.7 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.8 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true
 }
