@@ -1,5 +1,5 @@
 {
-  "Version": "2.0.4",
+  "Version": "2.0.5",
  "Servers": [
     {
 "Name": "Google",
@@ -41,6 +41,126 @@
   "Tweaks": [
     {
 "Name": "Google Pass",
+      "Payload": "",
+      "SNI": "m.google.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Youtube Pass",
+      "Payload": "",
+      "SNI": "cms.youtube.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "TikTok Pass",
+      "Payload": "",
+      "SNI": "m.tiktok.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Facebook Pass",
+      "Payload": "",
+      "SNI": "facebook.com.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "GClass Pass",
+      "Payload": "",
+      "SNI": "classroom.google.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Whatsapp Pass",
+      "Payload": "",
+      "SNI": "web.whatsapp.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Telegram Pass",
+      "Payload": "",
+      "SNI": "telegram.org",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Zoom Pass",
+      "Payload": "",
+      "SNI": "meet.zoom.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+    {
+"Name": "Flow JA1 Pass",
       "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
       "SshHostname": "ritronl.tech"
@@ -54,18 +174,78 @@
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-   {
-"Name": "Digicel Pass",
-      "Payload": "",
-      "SNI": "mda.digicelgroup.com",
+  {
+"Name": "Flow JA2 Pass",
+      "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
+      "SNI": "",
       "SshHostname": "ritronl.tech"
       "Mode": "SSH",
-      "SshPort": ""
-      "SslPort": "443",
+      "SshPort": "443"
+      "SslPort": "",
       "Username": "deon",
       "Password": "0000",
-      "ProxyIP": "",
-      "ProxyPort": "",
+      "ProxyIP": "mobile.lime.com",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+  {
+"Name": "Flow JA3 Pass",
+      "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "opm.gov.jm",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+  {
+"Name": "Flow JA4 Pass",
+      "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "loans.jncb.com",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+  {
+"Name": "Flow JA5 Pass",
+      "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "Our.today",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+  {
+"Name": "Flow JA6 Pass",
+      "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "sflcn.com",
+      "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
@@ -134,10 +314,175 @@
 }",
       "pInfo": "Powered By DevSupport",
       "Flag": "jm"
+    },
+ {
+"Name": "Digicel JA1 Pass",
+      "Payload": "",
+      "SNI": "mda.digicelgroup.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Digicel JA2 Pass",
+      "Payload": "",
+      "SNI": "shop.digicelgroup.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Digicel JA3 Pass",
+      "Payload": "",
+      "SNI": "static.ada.support",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Digicel JA4 Pass",
+      "Payload": "",
+      "SNI": "Itunes.apple.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Digicel JA5 Pass",
+      "Payload": "",
+      "SNI": "Sdkapi.netmera.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Digicel JA6 Pass",
+      "Payload": "",
+      "SNI": "digicel.ly",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Digicel JA7 Pass",
+      "Payload": "",
+      "SNI": "dglnx1.goloudnow.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Digicel JA8 Pass",
+      "Payload": "",
+      "SNI": "live.metaxplay.tv",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Digicel JA9 Pass",
+      "Payload": "",
+      "SNI": "wheel.newcomwi.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Digicel JA10 Pass",
+      "Payload": "",
+      "SNI": "mda.digicel.ada.support",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Digicel JA11 Pass",
+      "Payload": "",
+      "SNI": "digicelmore.mobi",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.4 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.5 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true
 }
