@@ -1,5 +1,5 @@
 {
-  "Version": "2.0.6",
+  "Version": "2.0.7",
  "Servers": [
     {
 "Name": "Google",
@@ -491,10 +491,40 @@
       "ProxyPort": "",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
+    },
+{
+"Name": "Tigo Pass",
+      "Payload": "",
+      "SNI": "securetoken.googleapis.com",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+{
+"Name": "All E-Sim Pass",
+      "Payload": "GET / HTTP/1.1[crlf]Host: ritronl.tech[crlf]Upgrade: websocket[crlf][crlf]",
+      "SNI": "",
+      "SshHostname": "ritronl.tech"
+      "Mode": "SSH",
+      "SshPort": "443"
+      "SslPort": "",
+      "Username": "deon",
+      "Password": "0000",
+      "ProxyIP": "status.stripe.com",
+      "ProxyPort": "80",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.6 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.7 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true
 }
