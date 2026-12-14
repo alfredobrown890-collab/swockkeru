@@ -1,9 +1,21 @@
 {
-  "Version": "2.0.5",
+  "Version": "2.0.6",
  "Servers": [
     {
 "Name": "Google",
       "DNS": "8.8.8.8",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "OpenDNS",
+      "DNS": "208.67.222.222",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
+"Name": "Surfshark",
+      "DNS": "194.169.169.169",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
@@ -482,7 +494,7 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.5 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.6 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true
 }
