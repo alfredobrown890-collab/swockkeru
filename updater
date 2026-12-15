@@ -1,5 +1,5 @@
 {
-  "Version": "2.0.8",
+  "Version": "2.0.9",
  "Servers": [
     {
 "Name": "Google",
@@ -262,7 +262,7 @@
       "Flag": "icon"
     },
 {
-      "Name": "Flow WorldWide PPass",
+      "Name": "Flow WorldWide Pass",
       "Subname": "Xray JSON (VMess/VLESS/Trojan)",
       "Mode": "Xray",
       "Json": "{
@@ -372,20 +372,72 @@
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Digicel JA4 Pass",
-      "Payload": "",
-      "SNI": "Itunes.apple.com",
-      "SshHostname": "ritronl.tech"
-      "Mode": "SSH",
-      "SshPort": ""
-      "SslPort": "443",
-      "Username": "deon",
-      "Password": "0000",
-      "ProxyIP": "",
-      "ProxyPort": "",
-      "pInfo": "powered by DevSupport ",
-      "Flag": "icon"
+{
+      "Name": "Digicel JA3 Pass",
+      "Subname": "Xray JSON (VMess/VLESS/Trojan)",
+      "Mode": "Xray",
+      "Json": "{
+  "log": {
+    "loglevel": "warning"
+  },
+  "inbounds": [
+    {
+      "listen": "127.0.0.1",
+      "port": 10808,
+      "protocol": "socks",
+      "settings": {
+        "auth": "noauth",
+        "udp": true
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "tag": "ss-ws-tls",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "cdn.disws.shop",
+            "port": 443,
+            "method": "chacha20-poly1305",
+            "password": "4ZmqYjGDjh7GbuW1Vjaag1wv"
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "Itunes.apple.com",
+          "allowInsecure": true
+        },
+        "wsSettings": {
+          "path": "/ss-ws",
+          "headers": {
+            "Host": "cdn.disws.shop"
+          }
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "xudpConcurrency": 16,
+        "xudpProxyUDP443": "allow"
+      }
+    }
+  ],
+  "routing": {
+    "rules": [
+      {
+        "type": "field",
+        "network": "udp",
+        "outboundTag": "ss-ws-tls"
+      }
+    ]
+  }
+}",
+      "pInfo": "Powered By DevSupport",
+      "Flag": "jm"
     },
  {
 "Name": "Digicel JA5 Pass",
@@ -417,20 +469,72 @@
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Digicel JA7 Pass",
-      "Payload": "",
-      "SNI": "dglnx1.goloudnow.com",
-      "SshHostname": "ritronl.tech"
-      "Mode": "SSH",
-      "SshPort": ""
-      "SslPort": "443",
-      "Username": "deon",
-      "Password": "0000",
-      "ProxyIP": "",
-      "ProxyPort": "",
-      "pInfo": "powered by DevSupport ",
-      "Flag": "icon"
+{
+      "Name": "Digicel JA7 Pass",
+      "Subname": "Xray JSON (VMess/VLESS/Trojan)",
+      "Mode": "Xray",
+      "Json": "{
+  "log": {
+    "loglevel": "warning"
+  },
+  "inbounds": [
+    {
+      "listen": "127.0.0.1",
+      "port": 10808,
+      "protocol": "socks",
+      "settings": {
+        "auth": "noauth",
+        "udp": true
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "tag": "ss-ws-tls",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "cdn.disws.shop",
+            "port": 443,
+            "method": "chacha20-poly1305",
+            "password": "4ZmqYjGDjh7GbuW1Vjaag1wv"
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "dglnx1.goloudnow.com",
+          "allowInsecure": true
+        },
+        "wsSettings": {
+          "path": "/ss-ws",
+          "headers": {
+            "Host": "cdn.disws.shop"
+          }
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "xudpConcurrency": 16,
+        "xudpProxyUDP443": "allow"
+      }
+    }
+  ],
+  "routing": {
+    "rules": [
+      {
+        "type": "field",
+        "network": "udp",
+        "outboundTag": "ss-ws-tls"
+      }
+    ]
+  }
+}",
+      "pInfo": "Powered By DevSupport",
+      "Flag": "jm"
     },
  {
 "Name": "Digicel JA8 Pass",
@@ -674,7 +778,7 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.8 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.9 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true
 }
