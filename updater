@@ -91,6 +91,19 @@
       "Flag": "icon"
     },
  {
+"Name": "All Gaming Pass",
+      "Payload": "",
+      "SNI": "www.speed.one",
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "Mode": "SSH",
+      "SshPort": ""
+      "SslPort": "443",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+ {
 "Name": "All Social Pass",
       "Payload": "",
       "SNI": "cms.youtube.com;m.whatsapp.net;web.whatsapp.com;en.wikipedia.org;s.youtube.com;telegram.org;m.tiktok.com;api.snapchat.com;x.com;m.youtube.com;m.snapchat.com;www.youtube.com;ir.netflix.net;updates.netflix.com;www.netflix.com;m.whatsapp.net;www.youtube.com;www.icq.com;www.snapchat.com.m.me;www.tiktok.com;www.facebook.com;www.snapchat.com;www.instagram.com;www.twitter.com;lite.facebook.com;cache.netflix.com;autocomplete.netflix.com;m.viber.com;m.messenger.com;m.soundcloud.com;m.duo.google.com",
