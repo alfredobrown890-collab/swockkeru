@@ -1,141 +1,89 @@
 {
   "Version": "2.0.11",
- "RotateSSHDetails": [
+  "RotateSSHDetails": [
     {
-"Name": "gu1",
-     "SshHostname": "de-3.stunnel.cc"
-     "Username": "tunnel-revii",
-     "Password": "123456",
+      "Name": "gu1",
+      "SshHostname": "de-3.stunnel.cc",
+      "Username": "tunnel-revii",
+      "Password": "123456"
     },
- {
-"Name": "gu2",
-     "SshHostname": "us-3.stunnel.cc"
-     "Username": "tunnel-testvb,
-     "Password": "123456",
-    },
- {
-"Name": "gu3",
-     "SshHostname": "sg-4.stunnel.cc"
-     "Username": "tunnel-tuilo",
-     "Password": "123456",
-    },
-  {
-"Name": "gu4",
-     "SshHostname": "ritronl.tech"
-     "Username": "deon",
-     "Password": "0000",
-    },
-]
- "Servers": [
     {
-"Name": "Google",
+      "Name": "gu2",
+      "SshHostname": "us-3.stunnel.cc",
+      "Username": "tunnel-testvb",
+      "Password": "123456"
+    },
+    {
+      "Name": "gu3",
+      "SshHostname": "sg-4.stunnel.cc",
+      "Username": "tunnel-tuilo",
+      "Password": "123456"
+    },
+    {
+      "Name": "gu4",
+      "SshHostname": "ritronl.tech",
+      "Username": "deon",
+      "Password": "0000"
+    }
+  ],
+  "Servers": [
+    {
+      "Name": "Google",
       "DNS": "8.8.8.8",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "OpenDNS",
+    {
+      "Name": "OpenDNS",
       "DNS": "208.67.222.222",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Surfshark",
+    {
+      "Name": "Surfshark",
       "DNS": "194.169.169.169",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-  {
-"Name": "Cloudflare",
+    {
+      "Name": "Cloudflare",
       "DNS": "1.1.1.1",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-  {
-"Name": "Quad 9",
+    {
+      "Name": "Quad 9",
       "DNS": "9.9.9.9",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-  {
-"Name": "Rapid",
+    {
+      "Name": "Rapid",
       "DNS": "10.10.10",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Jamaica 1",
+    {
+      "Name": "Jamaica 1",
       "DNS": "207.254.137.247",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Jamaica 2",
+    {
+      "Name": "Jamaica 2",
       "DNS": "63.143.98.133",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
-    },
-]
+    }
+  ],
   "Tweaks": [
     {
-"Name": "All Wifi & Data Pass",
+      "Name": "All Wifi & Data Pass",
       "Payload": "GET / HTTP/1.1[crlf]Host: [SshHostname][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "m.google.com",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": ""
-      "SslPort": "443",
-      "ProxyIP": "",
-      "ProxyPort": "",
-      "pInfo": "powered by DevSupport ",
-      "Flag": "icon"
-    },
- {
-"Name": "All Gaming Pass",
-      "Payload": "",
-      "SNI": "www.speed.one;www.speedtest.net;cdn.cloudflare.net",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
-      "Mode": "SSH",
-      "SshPort": ""
-      "SslPort": "443",
-      "ProxyIP": "",
-      "ProxyPort": "",
-      "pInfo": "powered by DevSupport ",
-      "Flag": "icon"
-    },
- {
-"Name": "All Social Pass",
-      "Payload": "",
-      "SNI": "cms.youtube.com;m.whatsapp.net;web.whatsapp.com;en.wikipedia.org;s.youtube.com;telegram.org;m.tiktok.com;api.snapchat.com;x.com;m.youtube.com;m.snapchat.com;www.youtube.com;ir.netflix.net;updates.netflix.com;www.netflix.com;m.whatsapp.net;www.youtube.com;www.icq.com;www.snapchat.com.m.me;www.tiktok.com;www.facebook.com;www.snapchat.com;www.instagram.com;www.twitter.com;lite.facebook.com;cache.netflix.com;autocomplete.netflix.com;m.viber.com;m.messenger.com;m.soundcloud.com;m.duo.google.com",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
-      "Mode": "SSH",
-      "SshPort": ""
-      "SslPort": "443",
-      "ProxyIP": "",
-      "ProxyPort": "",
-      "pInfo": "powered by DevSupport ",
-      "Flag": "icon"
-    },
- {
-"Name": "GClass Pass",
-      "Payload": "",
-      "SNI": "classroom.google.com",
-     "RotateSSHDetails": "gu1;gu2;gu3;gu4"
-      "Mode": "SSH",
-      "SshPort": ""
-      "SslPort": "443",
-      "ProxyIP": "",
-      "ProxyPort": "",
-      "pInfo": "powered by DevSupport ",
-      "Flag": "icon"
-    },
- {
-"Name": "Zoom Pass",
-      "Payload": "",
-      "SNI": "meet.zoom.com",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
-      "Mode": "SSH",
-      "SshPort": ""
+      "SshPort": "",
       "SslPort": "443",
       "ProxyIP": "",
       "ProxyPort": "",
@@ -143,156 +91,150 @@
       "Flag": "icon"
     },
     {
-"Name": "Flow JA1 Pass",
+      "Name": "All Gaming Pass",
+      "Payload": "",
+      "SNI": "www.speed.one;www.speedtest.net;cdn.cloudflare.net",
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
+      "Mode": "SSH",
+      "SshPort": "",
+      "SslPort": "443",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+    {
+      "Name": "All Social Pass",
+      "Payload": "",
+      "SNI": "cms.youtube.com;m.whatsapp.net;web.whatsapp.com;en.wikipedia.org;s.youtube.com;telegram.org;m.tiktok.com;api.snapchat.com;x.com;m.youtube.com;m.snapchat.com;www.youtube.com;ir.netflix.net;updates.netflix.com;www.netflix.com;m.whatsapp.net;www.youtube.com;www.icq.com;www.snapchat.com.m.me;www.tiktok.com;www.facebook.com;www.snapchat.com;www.instagram.com;www.twitter.com;lite.facebook.com;cache.netflix.com;autocomplete.netflix.com;m.viber.com;m.messenger.com;m.soundcloud.com;m.duo.google.com",
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
+      "Mode": "SSH",
+      "SshPort": "",
+      "SslPort": "443",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+    {
+      "Name": "GClass Pass",
+      "Payload": "",
+      "SNI": "classroom.google.com",
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
+      "Mode": "SSH",
+      "SshPort": "",
+      "SslPort": "443",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+    {
+      "Name": "Zoom Pass",
+      "Payload": "",
+      "SNI": "meet.zoom.com",
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
+      "Mode": "SSH",
+      "SshPort": "",
+      "SslPort": "443",
+      "ProxyIP": "",
+      "ProxyPort": "",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+    {
+      "Name": "Flow JA1 Pass",
       "Payload": "GET wss://[SshHostname]/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "moey.gov.jm",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-  {
-"Name": "Flow JA2 Pass",
+    {
+      "Name": "Flow JA2 Pass",
       "Payload": "GET wss://[SshHostname]/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-     "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "mobile.lime.com",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-  {
-"Name": "Flow JA3 Pass",
+    {
+      "Name": "Flow JA3 Pass",
       "Payload": "GET wss://[SshHostname]/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "opm.gov.jm",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-  {
-"Name": "Flow JA4 Pass",
+    {
+      "Name": "Flow JA4 Pass",
       "Payload": "GET wss://[SshHostname]/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-     "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "loans.jncb.com",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-  {
-"Name": "Flow JA5 Pass",
+    {
+      "Name": "Flow JA5 Pass",
       "Payload": "GET wss://[SshHostname]/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "Our.today",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-  {
-"Name": "Flow JA6 Pass",
+    {
+      "Name": "Flow JA6 Pass",
       "Payload": "GET wss://[SshHostname]/ HTTP/1.1[crlf]Host: Our.today[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "sflcn.com",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-{
+    {
       "Name": "Flow WorldWide Pass",
       "Subname": "Xray JSON (VMess/VLESS/Trojan)",
       "Mode": "Xray",
-      "Json": "{
-  "log": {
-    "loglevel": "warning"
-  },
-  "inbounds": [
-    {
-      "listen": "127.0.0.1",
-      "port": 10808,
-      "protocol": "socks",
-      "settings": {
-        "auth": "noauth",
-        "udp": true
-      }
-    }
-  ],
-  "outbounds": [
-    {
-      "tag": "ss-ws-tls",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "discoverflow.co",
-            "port": 443,
-            "method": "chacha20-poly1305",
-            "password": "L5SsZ8TygfiXErQW4hENfS2Z"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn.disws.shop"
-        },
-        "wsSettings": {
-          "path": "/ss-ws",
-          "headers": {
-            "Host": "cdn.disws.shop"
-          }
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "xudpConcurrency": 16,
-        "xudpProxyUDP443": "allow"
-      }
-    }
-  ],
-  "routing": {
-    "rules": [
-      {
-        "type": "field",
-        "network": "udp",
-        "outboundTag": "ss-ws-tls"
-      }
-    ]
-  }
-}",
+      "Json": "{\"log\":{\"loglevel\":\"warning\"},\"inbounds\":[{\"listen\":\"127.0.0.1\",\"port\":10808,\"protocol\":\"socks\",\"settings\":{\"auth\":\"noauth\",\"udp\":true}}],\"outbounds\":[{\"tag\":\"ss-ws-tls\",\"protocol\":\"shadowsocks\",\"settings\":{\"servers\":[{\"address\":\"discoverflow.co\",\"port\":443,\"method\":\"chacha20-poly1305\",\"password\":\"L5SsZ8TygfiXErQW4hENfS2Z\"}]},\"streamSettings\":{\"network\":\"ws\",\"security\":\"tls\",\"tlsSettings\":{\"serverName\":\"cdn.disws.shop\"},\"wsSettings\":{\"path\":\"/ss-ws\",\"headers\":{\"Host\":\"cdn.disws.shop\"}}},\"mux\":{\"enabled\":true,\"xudpConcurrency\":16,\"xudpProxyUDP443\":\"allow\"}}],\"routing\":{\"rules\":[{\"type\":\"field\",\"network\":\"udp\",\"outboundTag\":\"ss-ws-tls\"}]}}",
       "pInfo": "Powered By DevSupport",
       "Flag": "jm"
     },
- {
-"Name": "Digicel JA1 Pass",
+    {
+      "Name": "Digicel JA1 Pass",
       "Payload": "",
       "SNI": "mda.digicelgroup.com",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": ""
+      "SshPort": "",
       "SslPort": "443",
       "Username": "deon",
       "Password": "0000",
@@ -301,394 +243,276 @@
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Digicel JA2 Pass",
+    {
+      "Name": "Digicel JA2 Pass",
       "Payload": "",
       "SNI": "shop.digicelgroup.com",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": ""
+      "SshPort": "",
       "SslPort": "443",
       "ProxyIP": "",
       "ProxyPort": "",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Digicel JA3 Pass",
+    {
+      "Name": "Digicel JA3 Pass",
       "Payload": "",
       "SNI": "static.ada.support",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": ""
+      "SshPort": "",
       "SslPort": "443",
       "ProxyIP": "",
       "ProxyPort": "",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-{
+    {
       "Name": "Digicel JA3 Pass",
       "Subname": "Xray JSON (VMess/VLESS/Trojan)",
       "Mode": "Xray",
-      "Json": "{
-  "log": {
-    "loglevel": "warning"
-  },
-  "inbounds": [
-    {
-      "listen": "127.0.0.1",
-      "port": 10808,
-      "protocol": "socks",
-      "settings": {
-        "auth": "noauth",
-        "udp": true
-      }
-    }
-  ],
-  "outbounds": [
-    {
-      "tag": "ss-ws-tls",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "cdn.disws.shop",
-            "port": 443,
-            "method": "chacha20-poly1305",
-            "password": "4ZmqYjGDjh7GbuW1Vjaag1wv"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "Itunes.apple.com",
-          "allowInsecure": true
-        },
-        "wsSettings": {
-          "path": "/ss-ws",
-          "headers": {
-            "Host": "cdn.disws.shop"
-          }
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "xudpConcurrency": 16,
-        "xudpProxyUDP443": "allow"
-      }
-    }
-  ],
-  "routing": {
-    "rules": [
-      {
-        "type": "field",
-        "network": "udp",
-        "outboundTag": "ss-ws-tls"
-      }
-    ]
-  }
-}",
+      "Json": "{\"log\":{\"loglevel\":\"warning\"},\"inbounds\":[{\"listen\":\"127.0.0.1\",\"port\":10808,\"protocol\":\"socks\",\"settings\":{\"auth\":\"noauth\",\"udp\":true}}],\"outbounds\":[{\"tag\":\"ss-ws-tls\",\"protocol\":\"shadowsocks\",\"settings\":{\"servers\":[{\"address\":\"cdn.disws.shop\",\"port\":443,\"method\":\"chacha20-poly1305\",\"password\":\"4ZmqYjGDjh7GbuW1Vjaag1wv\"}]},\"streamSettings\":{\"network\":\"ws\",\"security\":\"tls\",\"tlsSettings\":{\"serverName\":\"Itunes.apple.com\",\"allowInsecure\":true},\"wsSettings\":{\"path\":\"/ss-ws\",\"headers\":{\"Host\":\"cdn.disws.shop\"}}},\"mux\":{\"enabled\":true,\"xudpConcurrency\":16,\"xudpProxyUDP443\":\"allow\"}}],\"routing\":{\"rules\":[{\"type\":\"field\",\"network\":\"udp\",\"outboundTag\":\"ss-ws-tls\"}]}}",
       "pInfo": "Powered By DevSupport",
       "Flag": "jm"
     },
- {
-"Name": "Digicel JA5 Pass",
+    {
+      "Name": "Digicel JA5 Pass",
       "Payload": "",
       "SNI": "Sdkapi.netmera.com",
-       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": ""
+      "SshPort": "",
       "SslPort": "443",
       "ProxyIP": "",
       "ProxyPort": "",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Digicel JA6 Pass",
+    {
+      "Name": "Digicel JA6 Pass",
       "Payload": "",
       "SNI": "digicel.ly",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": ""
+      "SshPort": "",
       "SslPort": "443",
       "ProxyIP": "",
       "ProxyPort": "",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-{
+    {
       "Name": "Digicel JA7 Pass",
       "Subname": "Xray JSON (VMess/VLESS/Trojan)",
       "Mode": "Xray",
-      "Json": "{
-  "log": {
-    "loglevel": "warning"
-  },
-  "inbounds": [
-    {
-      "listen": "127.0.0.1",
-      "port": 10808,
-      "protocol": "socks",
-      "settings": {
-        "auth": "noauth",
-        "udp": true
-      }
-    }
-  ],
-  "outbounds": [
-    {
-      "tag": "ss-ws-tls",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "cdn.disws.shop",
-            "port": 443,
-            "method": "chacha20-poly1305",
-            "password": "4ZmqYjGDjh7GbuW1Vjaag1wv"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "dglnx1.goloudnow.com",
-          "allowInsecure": true
-        },
-        "wsSettings": {
-          "path": "/ss-ws",
-          "headers": {
-            "Host": "cdn.disws.shop"
-          }
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "xudpConcurrency": 16,
-        "xudpProxyUDP443": "allow"
-      }
-    }
-  ],
-  "routing": {
-    "rules": [
-      {
-        "type": "field",
-        "network": "udp",
-        "outboundTag": "ss-ws-tls"
-      }
-    ]
-  }
-}",
+      "Json": "{\"log\":{\"loglevel\":\"warning\"},\"inbounds\":[{\"listen\":\"127.0.0.1\",\"port\":10808,\"protocol\":\"socks\",\"settings\":{\"auth\":\"noauth\",\"udp\":true}}],\"outbounds\":[{\"tag\":\"ss-ws-tls\",\"protocol\":\"shadowsocks\",\"settings\":{\"servers\":[{\"address\":\"cdn.disws.shop\",\"port\":443,\"method\":\"chacha20-poly1305\",\"password\":\"4ZmqYjGDjh7GbuW1Vjaag1wv\"}]},\"streamSettings\":{\"network\":\"ws\",\"security\":\"tls\",\"tlsSettings\":{\"serverName\":\"dglnx1.goloudnow.com\",\"allowInsecure\":true},\"wsSettings\":{\"path\":\"/ss-ws\",\"headers\":{\"Host\":\"cdn.disws.shop\"}}},\"mux\":{\"enabled\":true,\"xudpConcurrency\":16,\"xudpProxyUDP443\":\"allow\"}}],\"routing\":{\"rules\":[{\"type\":\"field\",\"network\":\"udp\",\"outboundTag\":\"ss-ws-tls\"}]}}",
       "pInfo": "Powered By DevSupport",
       "Flag": "jm"
     },
- {
-"Name": "Digicel JA8 Pass",
+    {
+      "Name": "Digicel JA8 Pass",
       "Payload": "",
       "SNI": "live.metaxplay.tv",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": ""
+      "SshPort": "",
       "SslPort": "443",
       "ProxyIP": "",
       "ProxyPort": "",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Digicel JA9 Pass",
+    {
+      "Name": "Digicel JA9 Pass",
       "Payload": "",
       "SNI": "wheel.newcomwi.com",
-       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": ""
+      "SshPort": "",
       "SslPort": "443",
       "ProxyIP": "",
       "ProxyPort": "",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Digicel JA10 Pass",
+    {
+      "Name": "Digicel JA10 Pass",
       "Payload": "",
       "SNI": "mda.digicel.ada.support",
-       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": ""
+      "SshPort": "",
       "SslPort": "443",
       "ProxyIP": "",
       "ProxyPort": "",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Digicel JA11 Pass",
+    {
+      "Name": "Digicel JA11 Pass",
       "Payload": "",
       "SNI": "digicelmore.mobi",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": ""
+      "SshPort": "",
       "SslPort": "443",
       "ProxyIP": "",
       "ProxyPort": "",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Digicel T&T1 Pass",
+    {
+      "Name": "Digicel T&T1 Pass",
       "Payload": "GET wss://ritronl.tech/ HTTP/1.1[crlf]Host: cdn.tstt.co.tt[crlf]Upgrade: websocket[crlf]Expect: 100-continue[crlf][crlf]",
       "SNI": "",
-     "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "atm.moniepoint.com",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Digicel T&T2 Pass",
+    {
+      "Name": "Digicel T&T2 Pass",
       "Payload": "GET wss://[SshHostname]/ HTTP/1.1[crlf]Host: cdn.tstt.co.tt[crlf]Upgrade: websocket[crlf]Expect: 100-continue[crlf][crlf]",
       "SNI": "",
-       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "partner.zoom.us",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-{
-"Name": "Tigo Pass",
+    {
+      "Name": "Tigo Pass",
       "Payload": "",
       "SNI": "securetoken.googleapis.com",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": ""
+      "SshPort": "",
       "SslPort": "443",
       "ProxyIP": "",
       "ProxyPort": "",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-{
-"Name": "All E-Sim Pass",
+    {
+      "Name": "All E-Sim Pass",
       "Payload": "GET / HTTP/1.1[crlf]Host: [SshHostname][crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "status.stripe.com",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Claro AU Pass",
+    {
+      "Name": "Claro AU Pass",
       "Payload": "GET / HTTP/1.1[crlf]Host: [SshHostname][crlf]Upgrade: websocket[crlf]Expect: 100-continue[crlf][crlf]",
       "SNI": "",
-       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "asistencia.claro.com.ar",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "MTN ZA1 Pass",
+    {
+      "Name": "MTN ZA1 Pass",
       "Payload": "GET / HTTP/1.1[crlf]Host: [SshHostname][crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "boksquad.co.za",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
-{
-"Name": "MTN ZA2 Pass",
+    {
+      "Name": "MTN ZA2 Pass",
       "Payload": "",
       "SNI": "www.mtnonlineschool.co.za",
-       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": ""
+      "SshPort": "",
       "SslPort": "443",
       "ProxyIP": "",
       "ProxyPort": "",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Telenor PK Pass",
+    {
+      "Name": "Telenor PK Pass",
       "Payload": "GET / HTTP/1.1[crlf]Host: [SshHostname][crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "www.telenor.com.pk",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Jio IN Pass",
+    {
+      "Name": "Jio IN Pass",
       "Payload": "GET / HTTP/1.1[crlf]Host: [SshHostname][crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "api.jio.com.1992.in",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Lebara NG1 Pass",
+    {
+      "Name": "Lebara NG1 Pass",
       "Payload": "GET / HTTP/1.1[crlf]Host: [SshHostname][crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "104.26.8.41",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Glo NG2 Pass",
+    {
+      "Name": "Glo NG2 Pass",
       "Payload": "GET / HTTP/1.1[crlf]Host: [SshHostname][crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "172.67.164.194",
       "ProxyPort": "80",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
- {
-"Name": "Mci Ir Pass",
+    {
+      "Name": "Mci Ir Pass",
       "Payload": "GET wss://[SshHostname]/ HTTP/1.1[crlf]Host: wfl.localizame.claro.com.gt[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "",
-       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "443"
+      "SshPort": "443",
       "SslPort": "",
       "ProxyIP": "wfl.localizame.claro.com.gt",
       "ProxyPort": "80",
@@ -700,5 +524,5 @@
   "Notes": "Official release Config 2.0.11 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true,
-  "RewardTime": 1hrs
+  "RewardTime": "1hrs"
 }
