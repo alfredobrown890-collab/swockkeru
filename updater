@@ -79,7 +79,7 @@
   "Tweaks": [
     {
 "Name": "Google Pass",
-      "Payload": "",
+      "Payload": "GET / HTTP/1.1[crlf]Host: [SshHostname][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "m.google.com",
       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
       "Mode": "SSH",
@@ -91,35 +91,9 @@
       "Flag": "icon"
     },
  {
-"Name": "Youtube Pass",
+"Name": "All Social Pass",
       "Payload": "",
-      "SNI": "cms.youtube.com",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
-      "Mode": "SSH",
-      "SshPort": ""
-      "SslPort": "443",
-      "ProxyIP": "",
-      "ProxyPort": "",
-      "pInfo": "powered by DevSupport ",
-      "Flag": "icon"
-    },
- {
-"Name": "TikTok Pass",
-      "Payload": "",
-      "SNI": "m.tiktok.com",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
-      "Mode": "SSH",
-      "SshPort": ""
-      "SslPort": "443",
-      "ProxyIP": "",
-      "ProxyPort": "",
-      "pInfo": "powered by DevSupport ",
-      "Flag": "icon"
-    },
- {
-"Name": "Facebook Pass",
-      "Payload": "",
-      "SNI": "facebook.com.com",
+      "SNI": "cms.youtube.com;m.whatsapp.net;web.whatsapp.com;en.wikipedia.org;s.youtube.com;telegram.org;m.tiktok.com;api.snapchat.com;x.com;m.youtube.com;m.snapchat.com;www.youtube.com;ir.netflix.net;updates.netflix.com;www.netflix.com;m.whatsapp.net;www.youtube.com;www.icq.com;www.snapchat.com.m.me;www.tiktok.com;www.facebook.com;www.snapchat.com;www.instagram.com;www.twitter.com;lite.facebook.com;cache.netflix.com;autocomplete.netflix.com;m.viber.com;m.messenger.com;m.soundcloud.com;m.duo.google.com",
       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
       "Mode": "SSH",
       "SshPort": ""
@@ -134,32 +108,6 @@
       "Payload": "",
       "SNI": "classroom.google.com",
      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
-      "Mode": "SSH",
-      "SshPort": ""
-      "SslPort": "443",
-      "ProxyIP": "",
-      "ProxyPort": "",
-      "pInfo": "powered by DevSupport ",
-      "Flag": "icon"
-    },
- {
-"Name": "Whatsapp Pass",
-      "Payload": "",
-      "SNI": "web.whatsapp.com",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
-      "Mode": "SSH",
-      "SshPort": ""
-      "SslPort": "443",
-      "ProxyIP": "",
-      "ProxyPort": "",
-      "pInfo": "powered by DevSupport ",
-      "Flag": "icon"
-    },
- {
-"Name": "Telegram Pass",
-      "Payload": "",
-      "SNI": "telegram.org",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4"
       "Mode": "SSH",
       "SshPort": ""
       "SslPort": "443",
