@@ -93,7 +93,7 @@
  {
 "Name": "All Gaming Pass",
       "Payload": "",
-      "SNI": "www.speed.one",
+      "SNI": "www.speed.one;www.speedtest.net;cdn.cloudflare.net",
       "RotateSSHDetails": "gu1;gu2;gu3;gu4"
       "Mode": "SSH",
       "SshPort": ""
