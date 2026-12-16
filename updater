@@ -1,23 +1,23 @@
 {
-  "Version": "2.0.9",
+  "Version": "2.0.10",
  "RotateSSHDetails": [
     {
 "Name": "gu1",
-     "SshHostname": "ritronl.tech"
-     "Username": "deon",
-     "Password": "0000",
+     "SshHostname": "de-3.stunnel.cc"
+     "Username": "tunnel-revii",
+     "Password": "123456",
     },
  {
 "Name": "gu2",
-     "SshHostname": "ritronl.tech"
-     "Username": "deon",
-     "Password": "0000",
+     "SshHostname": "us-3.stunnel.cc"
+     "Username": "tunnel-testvb,
+     "Password": "123456",
     },
  {
 "Name": "gu3",
-     "SshHostname": "ritronl.tech"
-     "Username": "deon",
-     "Password": "0000",
+     "SshHostname": "sg-4.stunnel.cc"
+     "Username": "tunnel-tuilo",
+     "Password": "123456",
     },
   {
 "Name": "gu4",
@@ -736,7 +736,7 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.9 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.10 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true
 }
