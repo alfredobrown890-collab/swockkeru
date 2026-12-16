@@ -699,5 +699,6 @@
   "Password": "Techjei1",
   "Notes": "Official release Config 2.0.10 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
-  "EnableAds": true
+  "EnableAds": true,
+  "RewardTime": 1hrs
 }
