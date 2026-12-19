@@ -224,7 +224,65 @@
       "Name": "Flow WorldWide Pass",
       "Subname": "Xray JSON (VMess/VLESS/Trojan)",
       "Mode": "Xray",
-      "Json": "{\"log\":{\"loglevel\":\"warning\"},\"inbounds\":[{\"listen\":\"127.0.0.1\",\"port\":10808,\"protocol\":\"socks\",\"settings\":{\"auth\":\"noauth\",\"udp\":true}}],\"outbounds\":[{\"tag\":\"ss-ws-tls\",\"protocol\":\"shadowsocks\",\"settings\":{\"servers\":[{\"address\":\"discoverflow.co\",\"port\":443,\"method\":\"chacha20-poly1305\",\"password\":\"L5SsZ8TygfiXErQW4hENfS2Z\"}]},\"streamSettings\":{\"network\":\"ws\",\"security\":\"tls\",\"tlsSettings\":{\"serverName\":\"cdn.disws.shop\"},\"wsSettings\":{\"path\":\"/ss-ws\",\"headers\":{\"Host\":\"cdn.disws.shop\"}}},\"mux\":{\"enabled\":true,\"xudpConcurrency\":16,\"xudpProxyUDP443\":\"allow\"}}],\"routing\":{\"rules\":[{\"type\":\"field\",\"network\":\"udp\",\"outboundTag\":\"ss-ws-tls\"}]}}",
+      "Json": "{
+  "log": {
+    "loglevel": "warning"
+  },
+  "inbounds": [
+    {
+      "listen": "127.0.0.1",
+      "port": 10808,
+      "protocol": "socks",
+      "settings": {
+        "auth": "noauth",
+        "udp": true
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "tag": "ss2022-ws-tls",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "discoverflow.co",
+            "port": 443,
+            "method": "2022-blake3-chacha20-poly1305",
+            "password": "ST9HJqnApry0oMnV4lR2IsaRiTrpF4WYWpkcYfmIfFU="
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "cdn.disws.shop"
+        },
+        "wsSettings": {
+          "path": "/ss2022-ws/14",
+          "headers": {
+            "Host": "cdn.disws.shop"
+          }
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "xudpConcurrency": 16,
+        "xudpProxyUDP443": "allow"
+      }
+    }
+  ],
+  "routing": {
+    "rules": [
+      {
+        "type": "field",
+        "network": "udp",
+        "outboundTag": "ss2022-ws-tls"
+      }
+    ]
+  }
+}",
       "pInfo": "Powered By DevSupport",
       "Flag": "jm"
     },
