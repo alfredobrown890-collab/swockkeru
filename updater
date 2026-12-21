@@ -1,10 +1,10 @@
 {
-  "Version": "2.0.12",
+  "Version": "2.0.14",
   "RotateSSHDetails": [
     {
       "Name": "gu1",
-      "SshHostname": "de-3.stunnel.cc",
-      "Username": "tunnel-revii",
+      "SshHostname": "usa4.vpnjz.com",
+      "Username": "Devsuo-vpnjantit.com",
       "Password": "123456"
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "Name": "gu3",
-      "SshHostname": "sg-4.stunnel.cc",
-      "Username": "tunnel-tuilo",
+      "SshHostname": "usa10.vpnjz.com",
+      "Username": "eghfg-vpnjantit.com",
       "Password": "123456"
     },
     {
@@ -331,7 +331,65 @@
       "Name": "Digicel JA3 Pass",
       "Subname": "Xray JSON (VMess/VLESS/Trojan)",
       "Mode": "Xray",
-      "Json": "{\"log\":{\"loglevel\":\"warning\"},\"inbounds\":[{\"listen\":\"127.0.0.1\",\"port\":10808,\"protocol\":\"socks\",\"settings\":{\"auth\":\"noauth\",\"udp\":true}}],\"outbounds\":[{\"tag\":\"ss-ws-tls\",\"protocol\":\"shadowsocks\",\"settings\":{\"servers\":[{\"address\":\"cdn.disws.shop\",\"port\":443,\"method\":\"chacha20-poly1305\",\"password\":\"4ZmqYjGDjh7GbuW1Vjaag1wv\"}]},\"streamSettings\":{\"network\":\"ws\",\"security\":\"tls\",\"tlsSettings\":{\"serverName\":\"Itunes.apple.com\",\"allowInsecure\":true},\"wsSettings\":{\"path\":\"/ss-ws\",\"headers\":{\"Host\":\"cdn.disws.shop\"}}},\"mux\":{\"enabled\":true,\"xudpConcurrency\":16,\"xudpProxyUDP443\":\"allow\"}}],\"routing\":{\"rules\":[{\"type\":\"field\",\"network\":\"udp\",\"outboundTag\":\"ss-ws-tls\"}]}}",
+      "Json": "{
+  "log": {
+    "loglevel": "warning"
+  },
+  "inbounds": [
+    {
+      "listen": "127.0.0.1",
+      "port": 10808,
+      "protocol": "socks",
+      "settings": {
+        "auth": "noauth",
+        "udp": true
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "tag": "ss2022-ws-tls",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "cdn.disws.shop",
+            "port": 443,
+            "method": "2022-blake3-chacha20-poly1305",
+            "password": "ST9HJqnApry0oMnV4lR2IsaRiTrpF4WYWpkcYfmIfFU="
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "Itunes.apple.com"
+        },
+        "wsSettings": {
+          "path": "/ss2022-ws/14",
+          "headers": {
+            "Host": "cdn.disws.shop"
+          }
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "xudpConcurrency": 16,
+        "xudpProxyUDP443": "allow"
+      }
+    }
+  ],
+  "routing": {
+    "rules": [
+      {
+        "type": "field",
+        "network": "udp",
+        "outboundTag": "ss2022-ws-tls"
+      }
+    ]
+  }
+}",
       "pInfo": "Powered By DevSupport",
       "Flag": "jm"
     },
@@ -579,8 +637,8 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.12 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.14 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true,
-  "RewardTime": "2hrs"
+  "RewardTime": "1.2hrs"
 }
