@@ -1,5 +1,5 @@
 {
-  "Version": "2.0.15",
+  "Version": "2.0.16",
   "RotateSSHDetails": [
     {
       "Name": "gu1",
@@ -637,8 +637,8 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.15 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.16 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true,
-  "RewardTime": "1.2hrs"
+  "RewardTime": "12hrs"
 }
