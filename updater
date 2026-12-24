@@ -1,5 +1,5 @@
 {
-  "Version": "2.0.18",
+  "Version": "2.0.19",
   "RotateSSHDetails": [
     {
       "Name": "gu1",
@@ -72,6 +72,18 @@
     {
       "Name": "Jamaica 2",
       "DNS": "63.143.98.133",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+    {
+      "Name": "Global 1",
+      "DNS": "127.0.0.1",
+      "pInfo": "powered by DevSupport ",
+      "Flag": "icon"
+    },
+    {
+      "Name": "Global 2",
+      "DNS": "0.0.0.0",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     }
@@ -637,7 +649,7 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.18 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.19 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true,
   "RewardTime": "4hrs"
