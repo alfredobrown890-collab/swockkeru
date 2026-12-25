@@ -1,23 +1,23 @@
 {
-  "Version": "2.0.19",
+  "Version": "2.0.20",
   "RotateSSHDetails": [
     {
       "Name": "gu1",
-      "SshHostname": "usa4.vpnjz.com",
-      "Username": "Devsuo-vpnjantit.com",
-      "Password": "123456"
+      "SshHostname": "ritronl.tech",
+      "Username": "deon",
+      "Password": "0000"
     },
     {
       "Name": "gu2",
-      "SshHostname": "us-3.stunnel.cc",
-      "Username": "tunnel-testvb",
-      "Password": "123456"
+      "SshHostname": "ritronl.tech",
+      "Username": "deon",
+      "Password": "0000"
     },
     {
       "Name": "gu3",
-      "SshHostname": "usa10.vpnjz.com",
-      "Username": "eghfg-vpnjantit.com",
-      "Password": "123456"
+      "SshHostname": "ritronl.tech",
+      "Username": "deon",
+      "Password": "0000"
     },
     {
       "Name": "gu4",
@@ -649,7 +649,7 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.19 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.20 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true,
   "RewardTime": "4hrs"
