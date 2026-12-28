@@ -1,23 +1,23 @@
 {
-  "Version": "2.0.25",
+  "Version": "2.0.26",
   "RotateSSHDetails": [
     {
       "Name": "gu1",
-      "SshHostname": "ritronl.tech",
-      "Username": "deon",
-      "Password": "0000"
+      "SshHostname": "ca1.vpnjantit.com",
+      "Username": "treksjb-vpnjantit.com",
+      "Password": "123456789"
     },
     {
       "Name": "gu2",
-      "SshHostname": "ritronl.tech",
-      "Username": "deon",
-      "Password": "0000"
+      "SshHostname": "us1.sshws.net",
+      "Username": "fastssh.com-reyeos",
+      "Password": "123456"
     },
     {
       "Name": "gu3",
-      "SshHostname": "ritronl.tech",
-      "Username": "deon",
-      "Password": "0000"
+      "SshHostname": "ovh4.sawonbhai.ggff.net",
+      "Username": "sawonbhai7925a1",
+      "Password": "sawonbhai4683a2"
     },
     {
       "Name": "gu4",
@@ -587,8 +587,8 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.25 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.26 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true,
-  "RewardTime": "4hrs"
+  "RewardTime": "8hrs"
 }
