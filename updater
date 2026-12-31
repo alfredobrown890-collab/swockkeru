@@ -1,5 +1,5 @@
 {
-  "Version": "2.0.28",
+  "Version": "2.0.29",
   "RotateSSHDetails": [
     {
       "Name": "gu1",
@@ -188,16 +188,10 @@
     },
     {
       "Name": "Digicel JA1 Pass",
-      "Payload": "",
-      "SNI": "mda.digicelgroup.com",
-      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "Mode": "SSH",
-      "SshPort": "",
+      "SNI": "cdn.digicelgroup.com",
+      "RotateSSHDetails": "gu1;gu2;gu3;gu4",
       "SslPort": "443",
-      "Username": "deon",
-      "Password": "0000",
-      "ProxyIP": "",
-      "ProxyPort": "",
       "pInfo": "powered by DevSupport ",
       "Flag": "icon"
     },
@@ -474,7 +468,7 @@
     }
   ],
   "Password": "Techjei1",
-  "Notes": "Official release Config 2.0.27 🔴New Tweaks Added Credits:DevSupport",
+  "Notes": "Official release Config 2.0.28 🔴New Tweaks Added Credits:DevSupport",
   "EnableTimer": true,
   "EnableAds": true,
   "RewardTime": "5hrs"
